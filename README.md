@@ -1,6 +1,6 @@
 # ALB
 
-ALB benchmarks 28 antimicrobial peptide (AMP) predictors across four peptide length ranges and five positive-to-negative ratios. The study compares three ensembles built from nine predictors and evaluates them on peptides first reported in 2024–2026.
+This study benchmarks 28 antimicrobial peptide (AMP) predictors across four peptide length ranges and five positive-to-negative ratios. The study compares three ensembles built from nine predictors and evaluates them on peptides first reported in 2024–2026.
 
 The five [Excel workbooks](data/) contain the sequences, reference labels and per-sequence predictions for all 20 benchmark datasets and five temporal validation datasets. To run PeptideCheck on a desktop, go directly to [Release](#release).
 
