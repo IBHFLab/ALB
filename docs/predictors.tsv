@@ -1,0 +1,29 @@
+Predictor	URL	Access_date	Record
+AMP Scanner V1	https://www.dveltri.com/ascan/v1/ascan.html	17 Dec 2026	Prediction batch or job
+AmPEP	https://app.cbbio.online/ampep/home	16 Dec 2026	Prediction batch or job
+CAMPR3_SVM	https://camp3.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+CAMPR3_RF	https://camp3.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+CAMPR3_ANN	https://camp3.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+AMP Scanner V2	https://www.dveltri.com/ascan/v2/ascan.html	17 Dec 2026	Prediction batch or job
+AmpGram	https://biongram.biotech.uni.wroc.pl/AmpGram/	16 Dec 2026	Prediction batch or job
+STM	https://www.portoreports.com/stm	16 Dec 2026	Prediction batch or job
+RF-AmPEP30	https://app.cbbio.online/ampep/home	16 Dec 2026	Prediction batch or job
+AI4AMP	http://symbiosis.iis.sinica.edu.tw/PC_6/	16 Dec 2026	Page or form check
+CAMPR4_Synthetic_SVM	https://camp.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+CAMPR4_Synthetic_RF	https://camp.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+CAMPR4_Synthetic_ANN	https://camp.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+CAMPR4_Natural_SVM	https://camp.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+CAMPR4_Natural_RF	https://camp.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+CAMPR4_Natural_ANN	https://camp.bicnirrh.res.in/predict/	17 Dec 2026	Prediction batch or job
+HydrAMP	https://hydramp.mimuw.edu.pl/	16 Dec 2026	Page or form check
+Macrel	https://www.big-data-biology.org/software/macrel/	16 Dec 2026	Prediction batch or job
+AntiBP3_ET	https://webs.iiitd.edu.in/raghava/antibp3/predict.php	16 Dec 2026	Prediction batch or job
+AntiBP3_SVC	https://webs.iiitd.edu.in/raghava/antibp3/predict.php	16 Dec 2026	Prediction batch or job
+AntiBP3_RF	https://webs.iiitd.edu.in/raghava/antibp3/predict.php	16 Dec 2026	Prediction batch or job
+AMPActiPred	https://ycclab.cuhk.edu.cn/AMPActiPred/	15 Dec 2026	Prediction batch or job
+KreinAMP_model1	https://comp.chem.nottingham.ac.uk/KreinAMP/	17 Dec 2026	Prediction batch or job
+KreinAMP_model2	https://comp.chem.nottingham.ac.uk/KreinAMP/	17 Dec 2026	Prediction batch or job
+TriNet	http://liulab.top/TriNet/server	16 Dec 2026	Page or form check
+PepNet	http://liulab.top/PepNet/server	17 Dec 2026	Prediction batch or job
+MAPLE	https://github.com/Harkool/MAPLE/releases/tag/maple-checkpoints		Local general AMP classifier, AMP.pt with ESM2-35M
+MAI_ESM2_3B	https://zenodo.org/records/17613552		Local global AMP classifier, ESM_esm2_3b_amp_model_46.pt

@@ -1,0 +1,45 @@
+{
+  "ratios": [
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "bands": {
+    "2-9": 1173,
+    "10-25": 2279,
+    "26-50": 1088,
+    "51-100": 616
+  },
+  "top": 10,
+  "feature_order": [
+    "AMPActiPred",
+    "AI4AMP",
+    "Macrel",
+    "KreinAMP_model2",
+    "RF-AmPEP30",
+    "AntiBP3_SVC",
+    "AMP Scanner V2",
+    "KreinAMP_model1",
+    "HydrAMP"
+  ],
+  "binary": [
+    "AMPActiPred",
+    "KreinAMP_model1",
+    "KreinAMP_model2"
+  ],
+  "forest": {
+    "n_estimators": 500,
+    "max_depth": 5,
+    "min_samples_leaf": 20,
+    "random_state": 42,
+    "n_jobs": 4
+  },
+  "bootstrap": {
+    "seed": 42,
+    "replicates": 10000
+  },
+  "rf_cutoff": 0.5,
+  "vote_epsilon": 1e-12
+}
